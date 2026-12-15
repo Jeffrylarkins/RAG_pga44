@@ -2,3 +2,6 @@ Flask
 langchain-chroma
 langchain-core
 langchain-openai
+chromadb==1.5.9
+openai
+gunicorn; sys_platform != "win32"
