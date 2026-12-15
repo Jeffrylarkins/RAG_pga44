@@ -12,6 +12,7 @@ import chat_backend
 class BackendTests(unittest.TestCase):
     def setUp(self):
         self.client = chat_backend.app.test_client()
+        print('Done')
 
     def test_health_does_not_initialize_rag(self):
         with patch.object(chat_backend, "get_rag", side_effect=AssertionError("Unexpected initialization")):
